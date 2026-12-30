@@ -114,7 +114,7 @@ Nyverra Nexus, Signa, Motions, & Vigil are officially live!
 
 | Platform | Function |
 |----------|----------|
-| **WEBFANG** | OSINT & reconnaissance intelligence engine *live* |
+| **WEBFANG** | OSINT & reconnaissance intelligence engine        *live* |
 | **BLOODFANG** | Offensive tooling suite with GUI + payload systems |
 | **SCRIPTFANG** | Payload generation & mutation framework |
 | **SoulSync** | Social and connections ecosystem |
