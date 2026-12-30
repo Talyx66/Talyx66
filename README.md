@@ -96,7 +96,12 @@ Nyverra Nexus, Signa, Motions, & Vigil are officially live!
 
 | Platform | Function |
 |----------|----------|
+| **Nyverra Nexus Defense** | Mission-critical defense, security & operational intelligence platform |
 | **Nyverra Nexus** | Next-gen Business Operations Dashboard |
+| **Nyverra Vigil** | AI-powered email security & phishing threat detection platform |
+| **Nyverra Motions** | Interactive digital motion & cursor visualization platform |
+| **Nyverra Signa** | Enterprise document management, editing & digital signature platform |
+| **Nyverra Verravex** | Intelligent business prospecting, lead discovery & outreach automation platform |
 | **Nyverra AI** | Artificial intelligence & automation initiative |
 | **WraithFrame** | Enterprise offensive security & threat intelligence platform |
 | **AetherGlass** | Planet-scale scientific & security observability platform |
