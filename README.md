@@ -89,7 +89,7 @@ Built & engineered from scratch, no templates.
 
 # Updates:
 ```
-Nyverra Nexus is officially live!
+Nyverra Nexus, Signa, Motions, & Vigil are officially live!
 ```
 
 # Nyverra Platform Ecosystem
