@@ -96,29 +96,29 @@ Nyverra Nexus, Signa, Motions, & Vigil are officially live!
 
 | Platform | Function |
 |----------|----------|
-| **Nyverra Nexus Defense** | Mission-critical defense, security & operational intelligence platform |
-| **Nyverra Nexus** | Next-gen Business Operations Dashboard |
-| **Nyverra Vigil** | AI-powered email security & phishing threat detection platform |
-| **Nyverra Motions** | Interactive digital motion & cursor visualization platform |
-| **Nyverra Signa** | Enterprise document management, editing & digital signature platform |
-| **Nyverra Verravex** | Intelligent business prospecting, lead discovery & outreach automation platform |
-| **Nyverra AI** | Artificial intelligence & automation initiative |
-| **WraithFrame** | Enterprise offensive security & threat intelligence platform |
-| **AetherGlass** | Planet-scale scientific & security observability platform |
-| **Nyverra Syntra** | Enterprise security analytics and threat detection Platform |
-| **Nyverra Atlas** | Robotics operating platform |
-| **EAGLESEER** | HUMINT & OSINT intelligence environment |
-| **VitalLine** | Electronic Medical Record (EMR) system |
+| **Nyverra Nexus Defense** | Mission-critical defense, security & operational intelligence platform `Active Development` |
+| **Nyverra Nexus** | Next-gen Business Operations Dashboard `Live` |
+| **Nyverra Vigil** | AI-powered email security & phishing threat detection platform `Live` |
+| **Nyverra Motions** | Interactive digital motion & cursor visualization platform `Live` |
+| **Nyverra Signa** | Enterprise document management, editing & digital signature platform `Live` |
+| **Nyverra Verravex** | Intelligent business prospecting, lead discovery & outreach automation platform `Internal Only` |
+| **Nyverra AI** | Artificial intelligence & automation initiative `Active Development` |
+| **WraithFrame** | Enterprise offensive security & threat intelligence platform `Active Development` |
+| **AetherGlass** | Planet-scale scientific & security observability platform `Active Development` |
+| **Nyverra Syntra** | Enterprise security analytics and threat detection Platform `Active Development` |
+| **Nyverra Atlas** | Robotics operating platform `Active Development` |
+| **EAGLESEER** | HUMINT & OSINT intelligence environment `Active Development` |
+| **VitalLine** | Electronic Medical Record (EMR) system `Active Development` |
 
 # Talyx Platform Ecosystem
 
 | Platform | Function |
 |----------|----------|
-| **WEBFANG** | OSINT & reconnaissance intelligence engine # `live`|
-| **BLOODFANG** | Offensive tooling suite with GUI + payload systems |
-| **SCRIPTFANG** | Payload generation & mutation framework |
-| **SoulSync** | Social and connections ecosystem |
-| **XTREME** | Advanced adversary emulation for authorized security testing |
+| **WEBFANG** | OSINT & reconnaissance intelligence engine `Live`|
+| **BLOODFANG** | Offensive tooling suite with GUI + payload systems `Live` |
+| **SCRIPTFANG** | Payload generation & mutation framework `Live` |
+| **SoulSync** | Social and connections ecosystem `Active Development` |
+| **XTREME** | Advanced adversary emulation for authorized security testing `Active Development` |
 
 ---
 
